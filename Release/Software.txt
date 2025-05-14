@@ -1,0 +1,108 @@
+Software Release: 
+
+ Funktionen (Software V2.1) [F]:
+- MCC UART2 Funktion (115200 Baud)
+- MCC I2C Funktion
+- OLED Anzeigebeispiel
+- Ladeanzeige
+- Proteus-2 Initialisierung 
+ - Verbundungsneuaufbau 
+- PTT auf Tasterdruck
+- Verbesserte Proteis-II Funktionen
+- Verbindung über Blutooth LE
+- Stabilitätsverbesserungen
+- Erneut Neu Funktionsversionen für Proteus2 
+- Status LED (nur ab Board V2.0)
+- Unendliche Reconect Versuche
+- Statusabfrage per Proteus App
+ - Hardware Version
+ - Software Version
+- BT-MAC abfrage per Proteus App
+- Neue Host BT-MAC übertragen per Proteus App
+- BT-MAC Speicherung auf EEPROM
+- Erste voll Funktions fähige Version
+- Neuste Version von Albrecht Bluetooth-PTT MK1
+- Feedback bei Speicherung von neuer Host MAC
+- Zeitabstand für verarebitung um Emfpänger einbeplant
+- Speicherung von mehreren Host MACs
+- Hilfemenü über Proteus App
+- Versuch der MAC-Liste in endlosdurchlauf
+
+
+ Funktionen (Software V2.0) [F]:
+- MCC UART2 Funktion (115200 Baud)
+- MCC I2C Funktion
+- OLED Anzeigebeispiel
+- Ladeanzeige
+- Proteus-2 Initialisierung 
+ - Verbundungsneuaufbau 
+- PTT auf Tasterdruck
+- Verbesserte Proteis-II Funktionen
+- Verbindung über Blutooth LE
+- Stabilitätsverbesserungen
+- Erneut Neu Funktionsversionen für Proteus2 
+- Status LED (nur ab Board V2.0)
+- Unendliche Reconect Versuche
+- Statusabfrage per Proteus App
+ - Hardware Version
+ - Software Version
+- BT-MAC abfrage per Proteus App
+- Neue Host BT-MAC übertragen per Proteus App
+- BT-MAC Speicherung auf EEPROM
+- Erste voll Funktions fähige Version
+- Neuste Version von Albrecht Bluetooth-PTT MK1
+- Feedback bei Speicherung von neuer Host MAC
+- Zeitabstand für verarebitung um Emfpänger einbeplant
+- Speicherung von mehreren Host MACs
+- Hilfemenü über Proteus App
+ 
+
+ Funktionen (Software V1.1) [F]:
+- MCC UART2 Funktion (115200 Baud)
+- MCC I2C Funktion
+- OLED Anzeigebeispiel
+- Ladeanzeige
+- Proteus-2 Initialisierung 
+ - Verbundungsneuaufbau 
+- PTT auf Tasterdruck
+- Verbesserte Proteis-II Funktionen
+- Verbindung über Blutooth LE
+- Stabilitätsverbesserungen
+- Erneut Neu Funktionsversionen für Proteus2 
+- Status LED (nur ab Board V2.0)
+- Unendliche Reconect Versuche
+- Statusabfrage per Proteus App
+ - Hardware Version
+ - Software Version
+- BT-MAC abfrage per Proteus App
+- Neue Host BT-MAC übertragen per Proteus App
+- BT-MAC Speicherung auf EEPROM
+- Erste voll Funktions fähige Version
+- Neuste Version von Albrecht Bluetooth-PTT MK1
+- Feedback bei Speicherung von neuer Host MAC
+- Zeitabstand für verarebitung um Emfpänger einbeplant
+
+
+ Funktionen (Software V1.0) [F]:
+- MCC UART2 Funktion (115200 Baud)
+- MCC I2C Funktion
+- OLED Anzeigebeispiel
+- Ladeanzeige
+- Proteus-2 Initialisierung 
+ - Verbundungsneuaufbau 
+- PTT auf Tasterdruck
+- Verbesserte Proteis-II Funktionen
+- Verbindung über Blutooth LE
+- Stabilitätsverbesserungen
+- Erneut Neu Funktionsversionen für Proteus2 
+- Status LED (nur ab Board V2.0)
+- Unendliche Reconect Versuche
+- Statusabfrage per Proteus App
+ - Hardware Version
+ - Software Version
+- BT-MAC abfrage per Proteus App
+- Neue Host BT-MAC übertragen per Proteus App
+- BT-MAC Speicherung auf EEPROM
+- Erste voll Funktions fähige Version
+- Neuste Version von Albrecht Bluetooth-PTT MK1
+- Feedback bei Speicherung von neuer Host MAC

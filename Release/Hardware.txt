@@ -1,0 +1,19 @@
+Hardware Release:
+
+ Board (Hardware V1.0) [F]:
+- PIC24FJ128GB204
+ - ICSP
+ - UART1
+  - Proteus-II
+ - I2C
+  - EEPROM (24AA08)
+- Taster
+- USB-C Buchse
+ - LiPo Ladechip
+  - Status LEDs
+  - JST Buchse
+   - Verpolungsschutz
+- Spannungsregler (3,3V)
+ - Glättungskondensatoren
+- Status LED
+- ESD Schutz
